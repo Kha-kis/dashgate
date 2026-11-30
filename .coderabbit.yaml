@@ -1,6 +1,6 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
 # CodeRabbit is an advisory reviewer, never a release or merge authority.
 # Configuration reference: https://docs.coderabbit.ai/reference/configuration
-version: 2
 language: en-US
 early_access: false
 enable_free_tier: true
