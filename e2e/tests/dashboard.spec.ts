@@ -166,7 +166,6 @@ test.describe('DashGate UI', () => {
     await page.locator('[data-tab="favorites"]').click();
     page.once('dialog', dialog => dialog.accept());
     await page.locator('#restoreLegacyMyApps').click();
-    await page.unroute('**/api/user/preferences');
     await expect(page.locator('#myAppsSection')).toContainText('New Name');
     await expect(page.locator('#myAppsSection .app-item')).toHaveCount(1);
     await expect.poll(async () => {
@@ -197,7 +196,6 @@ test.describe('DashGate UI', () => {
       await dialog.accept();
     });
     await page.locator('#restoreLegacyMyApps').click();
-    await page.unroute('**/api/user/preferences');
     await expect(page.locator('#myAppsSection .app-item')).toHaveCount(1);
     await expect.poll(async () => {
       const response = await page.request.get('/api/user/preferences');
